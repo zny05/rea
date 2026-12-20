@@ -13,7 +13,7 @@
 [![MCP tool catalog](https://img.shields.io/badge/MCP-tool_catalog-5c4ee5?style=flat-square)](docs/mcp-contracts.md#generated-catalog)
 [![Node.js requirements](https://img.shields.io/badge/Node.js-requirements-339933?style=flat-square&logo=nodedotjs&logoColor=white)](#what-you-can-analyze)
 [![skills.sh](https://skills.sh/b/morluto/rea?style=flat-square)](https://skills.sh/morluto/rea/reverse-engineer-anything)
-[![MIT license](https://img.shields.io/badge/license-MIT-f4c430?style=flat-square)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Discord](https://img.shields.io/discord/1556595354999332884?logo=discord&logoColor=white&label=Discord&color=5865F2)](https://discord.gg/GkcryMnJDM)
 
 <a href="https://trendshift.io/repositories/82054?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-82054" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/82054" alt="morluto%2Frea | Trendshift" width="250" height="55"/></a>
@@ -374,9 +374,9 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and checks,
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
 
-REA-authored code is licensed under MIT. Third-party material retains its own
+REA-authored code is licensed under MITNC-1.0. Third-party material retains its own
 licenses and copyright notices; see
 [Third-party notices](THIRD_PARTY_NOTICES.md) for the dependency inventory,
 preserved license texts, and external-tool terms.
@@ -387,4 +387,4 @@ licenses. REA grants no tool license, key, or activation entitlement. Trials and
 demos remain subject to vendor terms, including user, feature, automation, and
 output sharing restrictions. Cracked copies, stolen keys, unauthorized key
 sharing, and bypassing license restrictions are not authorized. This guidance
-does not amend MIT or third-party licenses.
+does not amend MITNC-1.0 or third-party licenses.

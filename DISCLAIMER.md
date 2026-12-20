@@ -115,7 +115,7 @@ affiliation with or endorsement by the REA project.
 ## Relationship to software licenses
 
 This document explains REA's intended use, user responsibilities, and community
-support boundaries. It does not amend the MIT license, impose additional
+support boundaries. It does not amend the MITNC-1.0 license, impose additional
 copyright-license conditions, replace upstream licenses, or grant rights to
 third-party software or targets. The applicable software licenses and agreements
 retain their own terms.
